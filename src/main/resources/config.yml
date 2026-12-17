@@ -1,0 +1,51 @@
+# ---------- PvPBot ----------
+# Dificuldade padrão: EASY, NORMAL, HARD, EXPERT
+default-difficulty: NORMAL
+
+# PASSIVE   = anda por aí como um jogador parado e REVIDA se você bater nele
+# AGGRESSIVE = ataca jogadores próximos sozinho
+default-mode: PASSIVE
+
+# Kit que o bot recebe ao nascer (nome de um kit do kits.yml). Deixe '' para nascer sem nada.
+default-kit: iron
+
+# Reflexo dos bots: 1.0 = normal, 1.5 = 50% mais lento, 0.8 = mais rápido
+reflex-multiplier: 1.0
+# Dá balde de água (MLG) a todos e poções de força/velocidade aos HARD/EXPERT
+auto-supplies: true
+
+# Limite de bots simultâneos no servidor
+max-bots: 40
+
+# Distância em que um bot AGGRESSIVE enxerga jogadores
+aggressive-detect-range: 16
+# Se o alvo ficar mais longe que isso, o bot desiste
+max-chase-distance: 48
+# Raio em que um bot passivo anda ao redor de onde nasceu
+wander-radius: 6
+
+# Detalhes para parecer um jogador de verdade
+fake-join-leave-messages: true   # "Nick joined the game" / "Nick left the game"
+death-messages: true             # mensagem de morte no chat
+show-in-tablist: true            # aparece na lista de jogadores (TAB)
+drop-items-on-death: true        # solta o inventário ao morrer
+
+# Skins aleatórias: o bot pega a skin de uma dessas contas (o servidor precisa de internet).
+# Troque/adicione nicks premium com as skins que você preferir.
+random-skins: true
+skins:
+  - Notch
+  - jeb_
+  - Dinnerbone
+  - Grumm
+  - Searge
+  - Xisuma
+  - Mumbo
+  - Dream
+  - Sapnap
+  - Skeppy
+  - BadBoyHalo
+  - Philza
+
+# Lista opcional de nicks. Vazia = gera nicks aleatórios automaticamente.
+names: []

@@ -1,0 +1,16 @@
+name: PvPBot
+main: com.pvpbot.PvPBotPlugin
+version: ${project.version}
+api-version: '1.21'
+depend: [Citizens]
+description: NPCs que agem como jogadores reais para treino de PvP.
+commands:
+  pvpbot:
+    description: Cria e gerencia bots de PvP.
+    usage: /pvpbot [spawn|remove|list|inv|kit|randomgear|difficulty|mode|reload]
+    aliases: [pvpb]
+    permission: pvpbot.use
+permissions:
+  pvpbot.use:
+    description: Permite usar o /pvpbot e abrir o inventário dos bots.
+    default: op
